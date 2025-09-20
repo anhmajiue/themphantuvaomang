@@ -1,0 +1,14 @@
+D:\Test\themvaomang\themvaomang\bin\Debug\net8.0\themvaomang.exe
+D:\Test\themvaomang\themvaomang\bin\Debug\net8.0\themvaomang.deps.json
+D:\Test\themvaomang\themvaomang\bin\Debug\net8.0\themvaomang.runtimeconfig.json
+D:\Test\themvaomang\themvaomang\bin\Debug\net8.0\themvaomang.dll
+D:\Test\themvaomang\themvaomang\bin\Debug\net8.0\themvaomang.pdb
+D:\Test\themvaomang\themvaomang\obj\Debug\net8.0\themvaomang.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\themvaomang\themvaomang\obj\Debug\net8.0\themvaomang.AssemblyInfoInputs.cache
+D:\Test\themvaomang\themvaomang\obj\Debug\net8.0\themvaomang.AssemblyInfo.cs
+D:\Test\themvaomang\themvaomang\obj\Debug\net8.0\themvaomang.csproj.CoreCompileInputs.cache
+D:\Test\themvaomang\themvaomang\obj\Debug\net8.0\themvaomang.dll
+D:\Test\themvaomang\themvaomang\obj\Debug\net8.0\refint\themvaomang.dll
+D:\Test\themvaomang\themvaomang\obj\Debug\net8.0\themvaomang.pdb
+D:\Test\themvaomang\themvaomang\obj\Debug\net8.0\themvaomang.genruntimeconfig.cache
+D:\Test\themvaomang\themvaomang\obj\Debug\net8.0\ref\themvaomang.dll
